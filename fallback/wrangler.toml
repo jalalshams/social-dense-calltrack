@@ -1,0 +1,11 @@
+# Deploy:  npx wrangler deploy  (from this folder)
+# Secrets: npx wrangler secret put TELNYX_API_KEY
+#          npx wrangler secret put TELNYX_PUBLIC_KEY
+#          npx wrangler secret put ROUTES            # JSON, see failover-worker.ts header
+#          npx wrangler secret put OPERATOR_ALERT_URL
+# Then set the Worker URL as `webhook_failover_url` on the Telnyx Call Control application
+# and the Messaging Profile. Free plan is plenty (100k requests/day).
+name = "calltrack-failover"
+main = "failover-worker.ts"
+compatibility_date = "2026-11-01"
+workers_dev = true
