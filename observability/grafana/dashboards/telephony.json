@@ -7,7 +7,7 @@
   ],
   "timezone": "browser",
   "schemaVersion": 39,
-  "version": 1,
+  "version": 2,
   "editable": false,
   "graphTooltip": 1,
   "refresh": "30s",
@@ -252,7 +252,7 @@
             "type": "prometheus",
             "uid": "calltrack-prom"
           },
-          "expr": "sum(increase(missed_call_sms_total{tenant_id=~\"$tenant\",outcome=\"sent\"}[24h]))",
+          "expr": "(sum(increase(missed_call_sms_total{tenant_id=~\"$tenant\",outcome=\"sent\"}[24h]))) or vector(0)",
           "instant": true
         }
       ],
@@ -278,7 +278,8 @@
                 "value": null
               }
             ]
-          }
+          },
+          "noValue": "0"
         },
         "overrides": []
       }
@@ -304,7 +305,7 @@
             "type": "prometheus",
             "uid": "calltrack-prom"
           },
-          "expr": "sum(increase(dlq_jobs_total[24h]))",
+          "expr": "(sum(increase(dlq_jobs_total[24h]))) or vector(0)",
           "instant": true
         }
       ],
@@ -334,7 +335,8 @@
                 "value": 1
               }
             ]
-          }
+          },
+          "noValue": "0"
         },
         "overrides": []
       }
@@ -360,7 +362,7 @@
             "type": "prometheus",
             "uid": "calltrack-prom"
           },
-          "expr": "sum(increase(stuck_calls_reconciled_total[24h]))",
+          "expr": "(sum(increase(stuck_calls_reconciled_total[24h]))) or vector(0)",
           "instant": true
         }
       ],
@@ -390,7 +392,8 @@
                 "value": 1
               }
             ]
-          }
+          },
+          "noValue": "0"
         },
         "overrides": []
       }
@@ -914,7 +917,8 @@
                 "value": null
               }
             ]
-          }
+          },
+          "noValue": "0"
         },
         "overrides": []
       }
@@ -978,7 +982,8 @@
                 "value": null
               }
             ]
-          }
+          },
+          "noValue": "0"
         },
         "overrides": []
       }
