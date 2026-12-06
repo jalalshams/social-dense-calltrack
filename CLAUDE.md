@@ -1,7 +1,6 @@
 # CLAUDE.md — Social Dense Calltrack
 
-Missed-call text-back + call-tracking microservice (Telnyx). Internal Social Dense product, not a
-client website: the studio-level CLAUDE.md phase gates do not apply to work inside this folder.
+Missed-call text-back + call-tracking microservice (Telnyx).
 This file is the contract for any agent or human changing this repo.
 
 ## What this service is (and refuses to become)
@@ -9,7 +8,7 @@ This file is the contract for any agent or human changing this repo.
 One deterministic service: inbound call on a tracking number → forward to the owner's mobile →
 log the CDR by channel → if unanswered, text the caller back → handle replies and 10DLC keywords →
 tell the owner. **No AI voice bots, no CRM, no new paid SaaS.** A feature that needs one is a
-different product. Push back on scope creep the same way the studio manual does (§13).
+different product. Push back on scope creep to keep the service small and deterministic.
 
 ## Architectural invariants — never break these
 

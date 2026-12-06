@@ -201,10 +201,9 @@ tenant's alert target.
 | 10DLC | one-time brand fee + ~$2–10/mo campaign | passed through |
 | Infra | 1 small VPS (~$6–12/mo) runs **many** tenants; Worker is free | Postgres is the only stateful dependency |
 
-**Marginal cost ≈ $10–20 per tenant per month** before 10DLC. Priced at $99–$199/month, or bundled
-into the Growth retainer (studio manual §17), gross margin is above 85%. The pitch is the
-dashboard: *"1 in 4 calls from your Google Ads line went unanswered; 60% of those callers texted
-back within an hour."*
+**Estimated infrastructure and carrier cost ≈ $10–20 per tenant per month** before 10DLC,
+with Postgres as the only stateful dependency and a per-tenant dashboard showing answered vs.
+missed calls by channel and text-back reply rates.
 
 ---
 
